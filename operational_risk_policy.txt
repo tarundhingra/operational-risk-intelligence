@@ -1,0 +1,17 @@
+ENTERPRISE OPERATIONAL RISK MANAGEMENT POLICY (POLICY ID: ORM-2026-01)
+Effective Date: January 15, 2026 | Owner: Chief Risk Officer (CRO)
+
+1. PURPOSE AND SCOPE
+This policy establishes the governance framework for identifying, assessing, mitigating, and reporting operational risks across all business units. Operational risk is defined as the risk of loss resulting from inadequate or failed internal processes, people, and systems, or from external events.
+
+2. INCIDENT REPORTING AND ESCALATION THRESHOLDS
+All operational risk incidents must be logged in the Enterprise Risk Portal within 24 hours of discovery.
+- Tier 1 (Critical Incident): Any event causing financial loss exceeding $250,000, regulatory breach, or customer data exposure. Must be escalated to the Chief Risk Officer (CRO) and Legal Counsel within 2 hours of detection.
+- Tier 2 (High Incident): Financial loss between $50,000 and $250,000, or system downtime exceeding 4 hours for core customer-facing services. Must be escalated to the Operational Risk Committee within 12 hours.
+- Tier 3 (Moderate/Low Incident): Financial loss below $50,000 with no regulatory or customer impact. Reviewed monthly by Department Risk Champions.
+
+3. BUSINESS CONTINUITY AND DISASTER RECOVERY (BCP/DR)
+Critical business functions must maintain a Recovery Time Objective (RTO) of no more than 4 hours and a Recovery Point Objective (RPO) of no more than 1 hour. Disaster recovery failover tests must be conducted semi-annually (every 6 months), and test results must be submitted to Internal Audit within 15 business days.
+
+4. ACCESS CONTROL AND SEGREGATION OF DUTIES
+Privileged system access requires Multi-Factor Authentication (MFA) and quarterly access reviews. No single employee may initiate, approve, and settle a financial transaction exceeding $10,000; dual-control authorization is mandatory.

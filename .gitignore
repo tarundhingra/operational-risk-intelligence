@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.deepeval/
+.streamlit/secrets.toml
+.DS_Store
